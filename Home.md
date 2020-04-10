@@ -14,7 +14,7 @@ The simplest way to install the MaximinOPF.jl is below:
 (MaximinOPF.jl) pkg> build
 (MaximinOPF.jl) pkg> test
 ```
-Detailed information on installation, model building, optimization support and other options is available at [Getting Started](./gettingstarted/). 
+Detailed information on installation, model building, optimization support and other options is available at [Getting Started](./Getting-Started/). 
 
 ## Links
 * Code Repository: [MaximinOPF.jl](https://github.com/Argonne-National-Laboratory/MaximinOPF.jl)
