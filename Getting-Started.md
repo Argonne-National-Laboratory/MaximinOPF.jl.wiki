@@ -43,7 +43,7 @@ The pm_data is the ParsedPowerSystemModel object that describes the input power 
 
 ### Model Building
 
-The building process is simply operated by calling the [API functions](../API/) in MaximinOPF module. In this example, we will call the MaximinOPFModel API to build a model.
+The building process is simply operated by calling the [API functions](./API/) in MaximinOPF module. In this example, we will call the MaximinOPFModel API to build a model.
 
 ```julia
 maxmin_model = MaximinOPF.MaximinOPFModel(pm_data, powerform)
