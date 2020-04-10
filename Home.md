@@ -20,7 +20,7 @@ Detailed information on installation, model building, optimization support and o
 * Code Repository: [MaximinOPF.jl](https://github.com/Argonne-National-Laboratory/MaximinOPF.jl)
 * User Guide: [Getting Started](./gettingstarted/)
 * API Documentation: [API Doc](./API/)
-* Mathematical Concept: [Mathematical Concept](./mathematicalconcept/)
+
 
 ## Team Members
 * Kibaek Kim: PI, Argonne National Laboratory, USA
