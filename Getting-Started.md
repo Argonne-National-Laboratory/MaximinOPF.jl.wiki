@@ -32,7 +32,7 @@ using PowerModels
 
 ### Input Preparing
 
-In this example, we will use IEEE 9-BUS power system as a sample input. The input files are available on the data folder. The first step is that preparing the inputs for the MaximinOPF module with the PowerModels.
+In this example, we will use IEEE 9-BUS power system as a sample input. The input files are available on the data folder. The first step is preparing the inputs for the MaximinOPF module with the PowerModels.
 
 ```julia
 pm_data = PowerModels.parse_file(./data/case9.m)
@@ -67,5 +67,5 @@ println("Time taken to solve is: ", result, " with status ",status,".")
 
 
 ## Mathematical Options
-The MaximinOPF.jl uses [PowerModels.jl](https://github.com/lanl-ansi/PowerModels.jl/tree/master/docs) to build power system variables and constraints in different form of the optimization problem.
+The MaximinOPF.jl uses [PowerModels.jl](https://github.com/lanl-ansi/PowerModels.jl/tree/master/docs) to build power system variables and constraints in the different form of the optimization problem.
 * TODO: Description of available PowerModel Options
